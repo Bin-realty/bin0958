@@ -72,7 +72,7 @@ h1 em{font-style:normal;color:var(--orange)}
 .hero .sub{font-size:15.5px;line-height:1.8;margin:18px 0 22px;max-width:560px;color:var(--ink)}
 .hero .sub p{margin:0 0 10px}
 .hero .sub .quote{color:#7d8a92;font-style:italic;font-size:14.5px;line-height:1.85;border-left:3px solid #e6dcc9;padding-left:12px;margin-top:14px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .hero .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;max-width:560px}
 .hero .tags span{font-size:12.5px;padding:5px 11px;border-radius:999px;background:#fff;border:1px solid #e6dfd0;color:var(--teal);font-weight:500}
 .portrait{position:relative;justify-self:center;width:min(100%,340px);aspect-ratio:1/1.04}
@@ -99,7 +99,9 @@ h1 em{font-style:normal;color:var(--orange)}
   .hero .sub{font-size:14.5px}
   .hero .sub{margin-inline:auto}
   .hero .tags span{flex:0 0 calc(25% - 6px);text-align:center;font-size:12px;padding:5px 2px;white-space:nowrap}
-  .hero .cta .btn{width:100%}
+  .hero .cta{flex-wrap:nowrap;gap:10px;margin-top:14px}
+  .hero .cta .btn{flex:1;padding:12px 10px}
+  .hero .in{padding-bottom:24px}
   .soc{grid-template-columns:repeat(5,1fr);gap:6px;max-width:none}
   .soc a{font-size:10.5px;padding:9px 2px 7px;gap:5px;border-radius:12px}
   .soc .ic{width:28px;height:28px;font-size:12px}
@@ -119,7 +121,7 @@ section.alt{background:#fff}
 @media (max-width:760px){section{padding:44px 0}.sec-h h2{font-size:24px}}
 
 /* 信任數字 */
-.stats{margin-top:-30px;position:relative;z-index:2;padding:0}
+.stats{margin-top:16px}
 .stats .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .stat{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:18px 18px 16px;border-top:4px solid var(--orange)}
 .stat .v{font-size:30px;font-weight:900;color:var(--teal);line-height:1.1;letter-spacing:-.5px}
@@ -156,14 +158,50 @@ section.alt{background:#fff}
 @media (max-width:860px){.lst{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.lst{grid-template-columns:1fr}}
 
-/* 工具 */
-.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tool{display:flex;gap:14px;align-items:center;background:#fff;border-radius:var(--r);padding:18px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:.2s;border:1px solid transparent}
+/* 工具（首屏下方，最顯眼） */
+.tools-sec{padding:28px 0 40px;background:linear-gradient(180deg,#eef1ec 0%,var(--bg) 120px)}
+.tools-sec .sec-h{margin-bottom:14px}
+.qf{background:#fff;border-radius:20px;box-shadow:var(--shadow);border:2px solid var(--orange);padding:18px 16px 16px;display:grid;gap:14px;max-width:760px}
+.qf-h{display:flex;gap:12px;align-items:center}
+.qf-h .ic{width:44px;height:44px;border-radius:12px;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.qf-h b{display:block;font-size:19px;color:var(--teal);font-weight:900;line-height:1.3}
+.qf-h small{display:block;font-size:13px;color:var(--muted);line-height:1.45}
+.qf-q .lb{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:8px;display:block}
+.qf-q .lb span{font-size:12px;color:var(--faint);font-weight:400;margin-left:6px}
+.qc{display:flex;flex-wrap:wrap;gap:8px}
+.qc input{position:absolute;opacity:0;pointer-events:none}
+.qc label{padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:14px;color:var(--ink);cursor:pointer;transition:.15s;user-select:none;-webkit-tap-highlight-color:transparent}
+.qc input:checked+label{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+.qc input:focus-visible+label{outline:2px solid var(--orange);outline-offset:2px}
+.qf-b{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.qf-b .lb{margin:0}
+.qf-b .bw{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;width:min(200px,55%)}
+.qf-b input{border:0;outline:0;font:inherit;font-size:16px;padding:10px 12px;width:100%;min-width:0}
+.qf-b i{font-style:normal;padding:0 12px;color:var(--muted);background:var(--bg);align-self:stretch;display:flex;align-items:center}
+.qf-b .bw:focus-within{border-color:var(--teal)}
+.qf-go{width:100%;font-size:16.5px;padding:15px 20px;border:0}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;max-width:760px}
+.tool{display:flex;gap:12px;align-items:center;background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:.2s;border:1px solid transparent;min-width:0}
 .tool:hover{border-color:var(--teal);transform:translateY(-2px)}
-.tool .ic{width:52px;height:52px;border-radius:14px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
-.tool h3{font-size:16.5px;color:var(--teal)}
-.tool p{font-size:13px;color:var(--muted);line-height:1.5;margin-top:2px}
-@media (max-width:860px){.tools{grid-template-columns:1fr}}
+.tool .ic{width:46px;height:46px;border-radius:12px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.tool h3{font-size:16px;color:var(--teal)}
+.tool p{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:2px}
+@media (max-width:420px){.tool{flex-direction:column;align-items:flex-start;gap:8px;padding:14px 12px}.tool .ic{width:40px;height:40px}}
+
+/* 個人介紹 */
+.ab{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:20px 18px;border-top:5px solid var(--orange);max-width:760px}
+.ab-top{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.ab-top img{width:72px;height:76px;object-fit:cover;object-position:top;border-radius:16px;flex:none}
+.ab-top b{display:block;font-size:22px;font-weight:900;color:var(--teal);letter-spacing:2px}
+.ab-top span{display:block;font-size:13px;color:var(--orange);font-weight:700;line-height:1.45}
+.ab .sub{font-size:15px;line-height:1.85}
+.ab .sub p{margin:0 0 10px}
+.ab .quote{color:#7d8a92;font-style:italic;font-size:14px;line-height:1.85;border-left:3px solid #e6dcc9;padding-left:12px;margin-top:12px}
+.ab .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.ab .tags span{font-size:12.5px;padding:5px 11px;border-radius:999px;background:var(--teal-l);color:var(--teal);font-weight:500}
+.ab .soc{max-width:none}
+.about .stats{max-width:760px}
+@media (max-width:760px){.about{padding-top:36px}.ab .soc{gap:6px}.ab .soc a{font-size:10.5px;padding:9px 2px 7px;gap:5px;border-radius:12px}.ab .soc .ic{width:28px;height:28px;font-size:12px}}
 
 /* 影片 */
 .ch{display:flex;align-items:center;gap:14px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:14px}
@@ -232,7 +270,7 @@ footer.legal a{color:var(--faint)}
 
 <div class="top"><div class="in">
  <a class="logo" href="./"><i><svg width="16" height="16" viewBox="0 0 64 64"><path d="M32 14 12 32h6v18h12V38h4v12h12V32h6z" fill="#fff"/></svg></i>蘇聖斌<small>｜台灣房屋 松竹十一期</small></a>
- <nav><a href="#services">服務</a><a href="#tools">實用工具</a><a href="#social">影片</a><a href="#contact">聯絡</a></nav>
+ <nav><a href="#tools">實用工具</a><a href="#about">個人介紹</a><a href="#services">服務</a><a href="#social">影片</a><a href="#contact">聯絡</a></nav>
  <a class="btn p sm" href="https://line.me/R/ti/p/@a0888" target="_blank" rel="noopener">加 LINE</a>
 </div></div>
 
@@ -245,12 +283,40 @@ footer.legal a{color:var(--faint)}
   </div>
   <div class="rest">
    <h1>買房換屋，<br class="mb">聖斌陪您<em>把家買對</em></h1>
+   <div class="cta"><a class="btn p" href="#tools">↓ 免費找房工具</a><a class="btn t" href="#about">認識聖斌</a></div>
+  </div>
+ </div>
+</header>
+
+<section id="tools" class="tools-sec">
+ <div class="in">
+  <div class="sec-h"><div class="k">TOOLS</div><h2>實用工具</h2><p>免費、不用登入，手機點一點就好。</p></div>
+  <form class="qf" id="qf" action="needs.html">
+   <div class="qf-h"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><div><b>找房需求單</b><small>先點 3 題，下一步填完一鍵傳 LINE 給聖斌</small></div></div>
+   <div class="qf-q"><div class="lb">1. 這次買房是？</div><div class="qc" data-n="purpose" data-t="radio"></div></div>
+   <div class="qf-q"><div class="lb">2. 想買哪種房子？<span>可複選</span></div><div class="qc" data-n="type" data-t="checkbox"></div></div>
+   <div class="qf-q"><div class="lb">3. 想住哪一區？<span>可複選</span></div><div class="qc" data-n="area" data-t="checkbox"></div></div>
+   <label class="qf-q qf-b"><span class="lb">總價預算</span><span class="bw"><input type="number" name="budget" inputmode="decimal" min="0" placeholder="例：1500"><i>萬</i></span></label>
+   <button class="btn p qf-go" type="submit">下一步：完成需求單 →</button>
+  </form>
+  <div class="tools">
+   <a class="tool" href="mortgage.html"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div><div><h3>房貸試算</h3><p>月付、自備款、寬限期一次算</p></div></a>
+   <a class="tool" href="assets/first-home-flow.pdf" target="_blank" rel="noopener"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h8M8 18h5"/></svg></div><div><h3>首購流程表</h3><p>出價到交屋，兩頁看懂</p></div></a>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="about">
+ <div class="in">
+  <div class="sec-h fx"><div class="k">ABOUT</div><h2>個人介紹</h2></div>
+  <div class="ab fx">
+   <div class="ab-top"><img src="assets/portrait.jpg" alt="蘇聖斌" width="88" height="92" loading="lazy"><div><b>蘇聖斌</b><span>專案經理</span><span>台灣房屋 松竹十一期特許加盟店</span></div></div>
    <div class="sub">
-    <p>目前任職台灣房屋 松竹十一期特許加盟店 專案經理。</p>
-    <p>謝謝您把一生最珍貴的資產交給聖斌<br>用地區、社區、門牌、實登、周遭、格局等，做深入分析與剖析。</p>
+    <p>謝謝您把一生最珍貴的資產交給聖斌。</p>
+    <p>我用地區、社區、門牌、實登、周遭、格局等，做深入分析與剖析，幫您比到對的那一戶。</p>
     <p class="quote">「善良誠信與好運」是我在業界學習到的核心<br>世上所有好運，都是實力與善良累積下來的伏筆。<br>一棵樹要長得高，在看不見的泥土裡，默默扎根多年。</p>
    </div>
-   <div class="cta"><a class="btn p" href="https://line.me/R/ti/p/@a0888" target="_blank" rel="noopener">加 LINE 聊聊</a></div>
+   <div class="tags"><span>大樓</span><span>別墅</span><span>店面</span><span>透套</span><span>土地</span><span>首購陪跑</span><span>換屋賣帶買</span><span>貸款規劃</span></div>
    <div class="soc">
     <a href="https://www.facebook.com/Su.Bin.0958810178" target="_blank" rel="noopener"><span class="ic" style="background:#1877f2">f</span>Facebook</a>
     <a href="https://www.instagram.com/bin_0958810178" target="_blank" rel="noopener"><span class="ic" style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)">IG</span>Instagram</a>
@@ -258,19 +324,17 @@ footer.legal a{color:var(--faint)}
     <a href="https://www.youtube.com/@Bin0958" target="_blank" rel="noopener"><span class="ic" style="background:#ff0000">▶</span>YouTube</a>
     <a href="https://www.tiktok.com/@bin0958810178" target="_blank" rel="noopener"><span class="ic" style="background:#111">♪</span>TikTok</a>
    </div>
-   <div class="tags"><span>大樓</span><span>別墅</span><span>店面</span><span>透套</span><span>土地</span><span>首購陪跑</span><span>換屋賣帶買</span><span>貸款規劃</span></div>
   </div>
+  <div class="stats"><div class="grid">
+   <div class="stat fx"><div class="v">No.1</div><div class="l">大台中成交總冠軍<br>松竹十一期特許加盟店</div></div>
+   <div class="stat fx"><div class="v">500<small>萬</small></div><div class="l">年度業績 500 萬<br>經紀人</div></div>
+   <div class="stat fx"><div class="v">5<small>年</small></div><div class="l">入行 5 年<br>北屯精耕、台中市各區</div></div>
+   <div class="stat fx"><div class="v">20<small>戶</small></div><div class="l">年度最高成交 20 戶<br>客製服務、每步講清楚</div></div>
+  </div></div>
  </div>
-</header>
+</section>
 
-<div class="stats"><div class="in"><div class="grid">
- <div class="stat fx"><div class="v">No.1</div><div class="l">大台中成交總冠軍<br>松竹十一期特許加盟店</div></div>
- <div class="stat fx"><div class="v">500<small>萬</small></div><div class="l">年度業績 500 萬<br>經紀人</div></div>
- <div class="stat fx"><div class="v">5<small>年</small></div><div class="l">入行 5 年<br>北屯精耕、台中市各區</div></div>
- <div class="stat fx"><div class="v">20<small>戶</small></div><div class="l">年度最高成交 20 戶<br>客製服務、每步講清楚</div></div>
-</div></div></div>
-
-<section id="services">
+<section id="services" class="alt">
  <div class="in">
   <div class="sec-h fx"><div class="k">SERVICES</div><h2>我能幫你什麼</h2><p>不只是帶看。從需求釐清、社區比對、貸款試算到斡旋簽約，每一步都有人陪。</p></div>
   <div class="svc">
@@ -284,17 +348,6 @@ footer.legal a{color:var(--faint)}
  </div>
 </section>
 
-
-<section id="tools" class="alt">
- <div class="in">
-  <div class="sec-h fx"><div class="k">TOOLS</div><h2>實用工具</h2><p>我做給客戶用的，免費、不用登入。</p></div>
-  <div class="tools">
-   <a class="tool fx" href="mortgage.html"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div><div><h3>房貸試算</h3><p>每月還款、自備款、寬限期、年限比較，填好可以直接傳給家人看。</p></div></a>
-   <a class="tool fx" href="needs.html"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 7-7"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><div><h3>找房需求單</h3><p>花 3 分鐘填好需求，一鍵傳 LINE 給我，之後聯絡直接談重點。</p></div></a>
-   <a class="tool fx" href="assets/first-home-flow.pdf" target="_blank" rel="noopener"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h8M8 18h5"/></svg></div><div><h3>首購流程表</h3><p>從出價斡旋到交屋，兩頁看懂每一步和要準備的費用。</p></div></a>
-  </div>
- </div>
-</section>
 
 <section id="social">
  <div class="in">
@@ -341,6 +394,27 @@ footer.legal a{color:var(--faint)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('fx-in');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.fx').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.fx').forEach(el=>el.classList.add('fx-in')),1200);
+
+/* 找房快速 3 題 → 帶到 needs.html 預先勾好（選項文字要和 needs.html 的 OPTS 一致） */
+const QO={
+  purpose:["首購自住","換屋自住","投資置產","自用店面"],
+  type:["電梯大樓","透天","華廈","店面","土地","都可以"],
+  area:["北屯十四期（洲際）","北屯區","西屯區","南屯區","七期","水湳經貿園區","不知道，請聖斌建議"]
+};
+const qf=document.getElementById('qf');
+qf.querySelectorAll('.qc').forEach(box=>{const n=box.dataset.n,t=box.dataset.t;
+  QO[n].forEach((o,i)=>{const id='q_'+n+i;const inp=document.createElement('input');inp.type=t;inp.name='q_'+n;inp.value=o;inp.id=id;
+    const lb=document.createElement('label');lb.htmlFor=id;lb.textContent=o;box.append(inp,lb);});
+});
+qf.addEventListener('change',e=>{const t=e.target;if(t.type!=='checkbox'||!t.checked)return;
+  const solo=['都可以','不知道，請聖斌建議'];const grp=qf.querySelectorAll('input[name="'+t.name+'"]');
+  grp.forEach(i=>{if(i!==t&&(solo.includes(t.value)||solo.includes(i.value)))i.checked=false;});
+});
+qf.addEventListener('submit',e=>{e.preventDefault();const p=new URLSearchParams();
+  ['purpose','type','area'].forEach(n=>{const v=[...qf.querySelectorAll('input[name="q_'+n+'"]:checked')].map(i=>i.value);if(v.length)p.set(n,v.join('|'));});
+  const b=parseFloat(qf.budget.value);if(b>0)p.set('budget',String(b));
+  location.href='needs.html'+(p.toString()?'?'+p:'');
+});
 
 /* 影片清單（data/videos.json，每天自動更新） */
 const vb=document.getElementById("vids");

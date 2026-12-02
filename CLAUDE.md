@@ -3,7 +3,7 @@
 網址：https://bin-realty.github.io/bin0958/
 
 - 純靜態、單檔 HTML、無 build。**上線方式：Pages 目前吃 `gh-pages` 分支**（GitHub 自動啟用的），所以每次改完要 `git push origin main` 再 `git push origin main:gh-pages`，兩個都推才會更新。（聖斌若哪天在 Settings → Pages 把來源改成 main，就不用再推 gh-pages。）
-- 頁面：index.html 品牌首頁（首頁不列在售物件，聖斌 11/07 決定砍掉）｜listing.html?code=L001 物件頁（只給連結用）｜mortgage.html 房貸試算｜needs.html 找房需求單｜sites.html 網站總覽。
+- 頁面：index.html 品牌首頁（首頁不列在售物件，聖斌 11/07 決定砍掉；12/02 改版順序：Hero → 實用工具（找房快速 3 題＋房貸試算＋首購流程表，手機首屏就看得到）→ 個人介紹 → 服務 → 影片 → 聯絡）。快速 3 題送出到 `needs.html?purpose=&type=a|b&area=&budget=`，needs.html 會預先勾好；選項文字要和 needs.html 的 OPTS 一致｜listing.html?code=L001 物件頁（只給連結用）｜mortgage.html 房貸試算｜needs.html 找房需求單｜sites.html 網站總覽。
 - 首頁「看影片認識我」讀 `data/videos.json`；`.github/workflows/videos.yml` 每天抓 YouTube 頻道 RSS 更新並自動 push main＋gh-pages。**改東西前先 `git pull`**，不然會和機器人的 commit 衝突。
 - 分享預覽卡 assets/og.jpg（1200×630）由 assets/og-src.html 用 headless Chrome 截圖再轉 JPG；首頁、試算頁、需求單的 og:image 都指向它。改文字就改 og-src.html 重出。LINE 對已傳過的連結會快取舊圖。
 - 素材：assets/portrait.jpg 是去黑邊後的形象照（原檔在 realty-data/assets/形象照/），assets/line_qr.png 是名片 QR 重裁加白邊版。

@@ -725,6 +725,21 @@ document.getElementById("editBtn").addEventListener("click",()=>{
   goStep(1);
   window.scrollTo({top:0,behavior:"smooth"});
 });
+/* 首頁快速 3 題帶過來的答案：?purpose=a&type=a|b&area=a|b&budget=1500 */
+(function(){
+  const q=new URLSearchParams(location.search); if(![...q.keys()].length) return;
+  const pick=(names,vals)=>vals.forEach(v=>{ for(const n of names){ const i=form.querySelector('input[name="'+n+'"][value="'+CSS.escape(v)+'"]'); if(i){ i.checked=true; break; } } });
+  const split=k=>(q.get(k)||"").split("|").map(s=>s.trim()).filter(Boolean);
+  pick(["purpose"],split("purpose"));
+  pick(["type"],split("type"));
+  pick(["areaHelp","areaCore","areaHot"],split("area"));
+  const b=parseFloat(q.get("budget")); if(b>0){ budgetIn.value=b; lastBudget=renderBudget(); }
+  syncAge(); syncConditional();
+  const n=form.querySelectorAll('input[name="purpose"]:checked,input[name="type"]:checked,input[name^="area"]:checked').length+(b>0?1:0);
+  if(n){ const tip=document.createElement("div"); tip.textContent="✓ 已帶入您在首頁選的 "+n+" 項答案，後面直接接著填就好。";
+    tip.style.cssText="background:#e6f0f3;color:#0f4c5c;font-weight:700;font-size:14px;padding:10px 14px;border-radius:12px;margin:0 0 12px";
+    form.parentNode.insertBefore(tip,form); }
+})();
 goStep(1);
 </script>
 </body>
