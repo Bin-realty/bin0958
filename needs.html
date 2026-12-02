@@ -128,6 +128,7 @@ section[data-step]:not([data-step="1"])>h2{display:none}
 .homebtn{position:fixed;top:calc(10px + env(safe-area-inset-top));left:12px;z-index:60;display:inline-flex;align-items:center;gap:6px;background:#e8731a;color:#fff!important;font-weight:900;font-size:15px;letter-spacing:1px;padding:10px 16px 10px 13px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.28);border:2px solid #fff;line-height:1}
 @media print{.homebtn{display:none}}
 .topbar{padding-top:22px;justify-content:flex-end;margin-bottom:6px}
+#done .actions .lineBtn{flex:1 1 100%;width:100%;font-size:18px;padding:17px 20px;text-align:center;justify-content:center}
 </style>
 </head>
 <body>
@@ -301,17 +302,17 @@ section[data-step]:not([data-step="1"])>h2{display:none}
   </form>
 
   <div id="done" hidden>
-    <header style="padding-bottom:0">
+    <header style="padding-block:8px 0">
       <div class="eyebrow">最後一步</div>
       <h1>按下綠色按鈕，傳給聖斌</h1>
       <p class="intro">會打開聖斌的 LINE，內容已經幫您填好，按「傳送」就完成。</p>
     </header>
-    <div class="contactcard"><b>蘇聖斌</b>台灣房屋 松竹十一期特許加盟店<br>LINE 官方帳號 ／ 電話：0958-810-178</div>
     <div class="actions">
       <a class="lineBtn" id="lineBtn" href="#" target="_blank" rel="noopener">用 LINE 傳給聖斌</a>
       <button type="button" class="ghost" id="copyBtn">複製內容</button>
       <button type="button" class="ghost" id="editBtn">回去修改</button>
     </div>
+    <div class="contactcard"><b>蘇聖斌</b>台灣房屋 松竹十一期特許加盟店<br>LINE 官方帳號 ／ 電話：0958-810-178</div>
     <div class="ok" id="copyMsg" hidden>已複製。打開 LINE 加入聖斌官方帳號（lin.ee/tcIH5J0），貼上後傳送即可。</div>
     <p class="note" style="margin:0">如果按鈕沒反應：先按「複製內容」，再到 LINE 加入 <a href="https://lin.ee/tcIH5J0">聖斌官方帳號</a> 貼上傳送；或直接來電 0958-810-178。</p>
     <div class="sumbox" id="sum" tabindex="0"></div>
@@ -703,7 +704,8 @@ form.addEventListener("submit",e=>{
   form.hidden=true;
   document.getElementById("bar").hidden=true;
   document.getElementById("stepper").hidden=true;
-  document.querySelector(".wrap > header").hidden=false;
+  document.querySelector(".wrap > header").hidden=true;
+  const pt=document.getElementById("prefillTip"); if(pt) pt.hidden=true;
   document.getElementById("done").hidden=false;
   window.scrollTo({top:0,behavior:"smooth"});
 });
@@ -740,7 +742,7 @@ document.getElementById("editBtn").addEventListener("click",()=>{
   const b=parseFloat(q.get("budget")); if(b>0){ budgetIn.value=b; lastBudget=renderBudget(); }
   syncAge(); syncConditional();
   const n=form.querySelectorAll('input[name="purpose"]:checked,input[name="type"]:checked,input[name^="area"]:checked').length+(b>0?1:0);
-  if(n){ const tip=document.createElement("div"); tip.textContent="✓ 已帶入您在首頁選的 "+n+" 項答案，後面直接接著填就好。";
+  if(n){ const tip=document.createElement("div"); tip.id="prefillTip"; tip.textContent="✓ 已帶入您在首頁選的 "+n+" 項答案，後面直接接著填就好。";
     tip.style.cssText="background:#e6f0f3;color:#0f4c5c;font-weight:700;font-size:14px;padding:10px 14px;border-radius:12px;margin:0 0 12px";
     form.parentNode.insertBefore(tip,form); }
 })();
