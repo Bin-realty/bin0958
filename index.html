@@ -161,32 +161,17 @@ section.alt{background:#fff}
 /* 工具（首屏下方，最顯眼） */
 .tools-sec{padding:28px 0 40px;background:linear-gradient(180deg,#eef1ec 0%,var(--bg) 120px)}
 .tools-sec .sec-h{margin-bottom:14px}
-.qf{background:#fff;border-radius:20px;box-shadow:var(--shadow);border:2px solid var(--orange);padding:18px 16px 16px;display:grid;gap:14px;max-width:760px}
-.qf-h{display:flex;gap:12px;align-items:center}
-.qf-h .ic{width:44px;height:44px;border-radius:12px;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
-.qf-h b{display:block;font-size:19px;color:var(--teal);font-weight:900;line-height:1.3}
-.qf-h small{display:block;font-size:13px;color:var(--muted);line-height:1.45}
-.qf-q .lb{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:8px;display:block}
-.qf-q .lb span{font-size:12px;color:var(--faint);font-weight:400;margin-left:6px}
-.qc{display:flex;flex-wrap:wrap;gap:8px}
-.qc input{position:absolute;opacity:0;pointer-events:none}
-.qc label{padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:14px;color:var(--ink);cursor:pointer;transition:.15s;user-select:none;-webkit-tap-highlight-color:transparent}
-.qc input:checked+label{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
-.qc input:focus-visible+label{outline:2px solid var(--orange);outline-offset:2px}
-.qf-b{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.qf-b .lb{margin:0}
-.qf-b .bw{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;width:min(200px,55%)}
-.qf-b input{border:0;outline:0;font:inherit;font-size:16px;padding:10px 12px;width:100%;min-width:0}
-.qf-b i{font-style:normal;padding:0 12px;color:var(--muted);background:var(--bg);align-self:stretch;display:flex;align-items:center}
-.qf-b .bw:focus-within{border-color:var(--teal)}
-.qf-go{width:100%;font-size:16.5px;padding:15px 20px;border:0}
-.tools{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;max-width:760px}
-.tool{display:flex;gap:12px;align-items:center;background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:.2s;border:1px solid transparent;min-width:0}
-.tool:hover{border-color:var(--teal);transform:translateY(-2px)}
-.tool .ic{width:46px;height:46px;border-radius:12px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
-.tool h3{font-size:16px;color:var(--teal)}
-.tool p{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:2px}
-@media (max-width:420px){.tool{flex-direction:column;align-items:flex-start;gap:8px;padding:14px 12px}.tool .ic{width:40px;height:40px}}
+.bigs{display:grid;gap:12px;max-width:760px}
+.big{display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 16px;border-radius:20px;background:var(--teal);color:#fff;text-decoration:none;box-shadow:0 8px 22px rgba(15,76,92,.22);transition:.18s;-webkit-tap-highlight-color:transparent}
+.big.o{background:var(--orange);box-shadow:0 8px 22px rgba(232,115,26,.35)}
+.big:active{transform:scale(.98)}
+.big:hover{filter:brightness(1.06)}
+.big .ic{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;flex:none}
+.big .tx{flex:1;min-width:0}
+.big b{display:block;font-size:20px;font-weight:900;letter-spacing:1px;line-height:1.3}
+.big small{display:block;font-size:13.5px;opacity:.92;line-height:1.4}
+.big i{font-style:normal;font-size:34px;line-height:1;opacity:.9;flex:none}
+@media (min-width:861px){.bigs{grid-template-columns:repeat(3,1fr);max-width:none}.big{min-height:110px}}
 
 /* 個人介紹 */
 .ab{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:20px 18px;border-top:5px solid var(--orange);max-width:760px}
@@ -290,18 +275,11 @@ footer.legal a{color:var(--faint)}
 
 <section id="tools" class="tools-sec">
  <div class="in">
-  <div class="sec-h"><div class="k">TOOLS</div><h2>實用工具</h2><p>免費、不用登入，手機點一點就好。</p></div>
-  <form class="qf" id="qf" action="needs.html">
-   <div class="qf-h"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><div><b>找房需求單</b><small>先點 3 題，下一步填完一鍵傳 LINE 給聖斌</small></div></div>
-   <div class="qf-q"><div class="lb">1. 這次買房是？</div><div class="qc" data-n="purpose" data-t="radio"></div></div>
-   <div class="qf-q"><div class="lb">2. 想買哪種房子？<span>可複選</span></div><div class="qc" data-n="type" data-t="checkbox"></div></div>
-   <div class="qf-q"><div class="lb">3. 想住哪一區？<span>可複選</span></div><div class="qc" data-n="area" data-t="checkbox"></div></div>
-   <label class="qf-q qf-b"><span class="lb">總價預算</span><span class="bw"><input type="number" name="budget" inputmode="decimal" min="0" placeholder="例：1500"><i>萬</i></span></label>
-   <button class="btn p qf-go" type="submit">下一步：完成需求單 →</button>
-  </form>
-  <div class="tools">
-   <a class="tool" href="mortgage.html"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div><div><h3>房貸試算</h3><p>月付、自備款、寬限期一次算</p></div></a>
-   <a class="tool" href="assets/first-home-flow.pdf" target="_blank" rel="noopener"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h8M8 18h5"/></svg></div><div><h3>首購流程表</h3><p>出價到交屋，兩頁看懂</p></div></a>
+  <div class="sec-h"><div class="k">TOOLS</div><h2>實用工具</h2><p>免費、不用登入，點了直接用。</p></div>
+  <div class="bigs">
+   <a class="big o" href="needs.html"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><span class="tx"><b>找房需求單</b><small>3 分鐘填好，一鍵傳 LINE 給聖斌</small></span><i>›</i></a>
+   <a class="big" href="mortgage.html"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><span class="tx"><b>房貸試算</b><small>月付、自備款、寬限期一次算</small></span><i>›</i></a>
+   <a class="big" href="assets/first-home-flow.pdf"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h8M8 18h5"/></svg></span><span class="tx"><b>首購流程表</b><small>出價到交屋，兩頁看懂</small></span><i>›</i></a>
   </div>
  </div>
 </section>
@@ -394,27 +372,6 @@ footer.legal a{color:var(--faint)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('fx-in');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.fx').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.fx').forEach(el=>el.classList.add('fx-in')),1200);
-
-/* 找房快速 3 題 → 帶到 needs.html 預先勾好（選項文字要和 needs.html 的 OPTS 一致） */
-const QO={
-  purpose:["首購自住","換屋自住","投資置產","自用店面"],
-  type:["電梯大樓","透天","華廈","店面","土地","都可以"],
-  area:["北屯十四期（洲際）","北屯區","西屯區","南屯區","七期","水湳經貿園區","不知道，請聖斌建議"]
-};
-const qf=document.getElementById('qf');
-qf.querySelectorAll('.qc').forEach(box=>{const n=box.dataset.n,t=box.dataset.t;
-  QO[n].forEach((o,i)=>{const id='q_'+n+i;const inp=document.createElement('input');inp.type=t;inp.name='q_'+n;inp.value=o;inp.id=id;
-    const lb=document.createElement('label');lb.htmlFor=id;lb.textContent=o;box.append(inp,lb);});
-});
-qf.addEventListener('change',e=>{const t=e.target;if(t.type!=='checkbox'||!t.checked)return;
-  const solo=['都可以','不知道，請聖斌建議'];const grp=qf.querySelectorAll('input[name="'+t.name+'"]');
-  grp.forEach(i=>{if(i!==t&&(solo.includes(t.value)||solo.includes(i.value)))i.checked=false;});
-});
-qf.addEventListener('submit',e=>{e.preventDefault();const p=new URLSearchParams();
-  ['purpose','type','area'].forEach(n=>{const v=[...qf.querySelectorAll('input[name="q_'+n+'"]:checked')].map(i=>i.value);if(v.length)p.set(n,v.join('|'));});
-  const b=parseFloat(qf.budget.value);if(b>0)p.set('budget',String(b));
-  location.href='needs.html'+(p.toString()?'?'+p:'');
-});
 
 /* 影片清單（data/videos.json，每天自動更新） */
 const vb=document.getElementById("vids");

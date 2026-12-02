@@ -125,11 +125,15 @@ section[data-step]:not([data-step="1"])>h2{display:none}
 .privacy{font-size:12px;color:var(--muted);text-align:center;margin-top:4px}
 .legal{font-size:11px;color:var(--muted);text-align:center;margin:14px 0 0;line-height:1.7}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.homebtn{position:fixed;top:calc(10px + env(safe-area-inset-top));left:12px;z-index:60;display:inline-flex;align-items:center;gap:6px;background:#e8731a;color:#fff!important;font-weight:900;font-size:15px;letter-spacing:1px;padding:10px 16px 10px 13px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.28);border:2px solid #fff;line-height:1}
+@media print{.homebtn{display:none}}
+.topbar{padding-top:22px;justify-content:flex-end;margin-bottom:6px}
 </style>
 </head>
 <body>
+<a class="homebtn" href="./"><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12 10 32h7v20h12V40h6v12h12V32h7z" fill="currentColor"/></svg>回首頁</a>
 <div class="wrap">
-  <div class="topbar"><a href="./">‹ 回聖斌首頁</a><a href="mortgage.html">完整房貸試算 ›</a></div>
+  <div class="topbar"><a href="mortgage.html">完整房貸試算 ›</a></div>
   <header>
     <div class="eyebrow">台中買屋・找房需求單</div>
     <h1>花 3 分鐘，<br>幫您找到對的房子</h1>
