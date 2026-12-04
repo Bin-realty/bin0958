@@ -9,5 +9,5 @@
 - 素材：assets/portrait.jpg 是去黑邊後的形象照（原檔在 realty-data/assets/形象照/），assets/line_qr.png 是名片 QR 重裁加白邊版。
 - 物件資料從 threads-poster 的 data/listings.json 直接讀（raw.githubusercontent），照片讀 threads-poster listings/<code小寫>/album/NN.jpg；本 repo 不存物件資料。
 - 公開 repo：絕不放客戶、屋主、電話、門牌號、底價、內部紀錄。聯絡資料只放名片上的公開資訊。
-- 稱呼一律「聖斌／蘇聖斌」。文案規則與署名見 threads-poster/CLAUDE.md；私人規則在 realty-data（私人 repo）。
+- 稱呼一律「聖斌／蘇聖斌」。文案規則與署名見私人 repo realty-data 的 docs/工作邏輯總綱.md §6。
 - 風格：深藍綠 #0f4c5c ＋ 台灣房屋橘 #e8731a，與 mortgage.html 同一套；手機 390px 不可橫向捲動。
