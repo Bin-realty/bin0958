@@ -53,6 +53,17 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
 @media print{.homebtn{display:none}.hdr .in{padding-top:0}}
 @media print{
   thead{display:table-header-group}
+  .two,.box,.kpis,table.tbl tr,ul.pts li{break-inside:avoid}
+  h3,.card h2,.card .lead{break-after:avoid}
+  #policy{break-before:page}
+  .sigcard h2{display:none}
+  .card h3{margin:8px 0 4px}
+  ul.pts li{margin:2px 0}
+  .box{font-size:12px;line-height:1.55;padding:8px 10px}
+  .card{margin-bottom:6px}
+  .sigcard{padding:8px 12px}
+  .sig{columns:2;line-height:1.7;font-size:12px}
+  .sig b{font-size:13px}
   @page{size:A4;margin:10mm}
   body{background:#fff;font-size:12px}
   .hdr{padding:12px 14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -78,73 +89,49 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
 <section class="card">
   <h2><span class="n">★</span>一頁看重點</h2>
   <div class="kpis">
-    <div class="kpi o"><b>48.0 萬/坪</b><span>本案開價（含 2 個車位，總價÷總坪）</span></div>
-    <div class="kpi o"><b>約 57 萬/坪</b><span>本案扣車位單價（雙車位以同社區實登 300 萬計）</span></div>
-    <div class="kpi"><b>2,880 萬</b><span>同格局最近成交（114/05，7 樓）</span></div>
+    <div class="kpi o"><b>2,880 萬</b><span>同格局最近成交（114/05，7 樓）</span></div>
+    <div class="kpi o"><b>0 筆</b><span>115 年至今社區成交登錄，釋出量少</span></div>
+    <div class="kpi"><b>41～59 萬/坪</b><span>周邊 15 年內豪宅大樓近一年扣車單價</span></div>
     <div class="kpi"><b>67～83 萬/坪</b><span>雙橡園近 5 年新案扣車單價</span></div>
   </div>
   <ul class="pts">
-    <li><b>社區行情一路往上：</b>同一款 68 坪三房，102 年成交約 1,430 萬，114/05 成交 2,880 萬，12 年約翻倍（年均約 6%）。</li>
-    <li><b>周邊 15 年內豪宅大樓：</b>步行 1 公里內近一年成交，扣車單價大多在 <b>41～59 萬</b>；屋齡 7～9 年的寶典人文天璽、惠宇清朗、國泰御博苑落在 49～59 萬。本案開價（扣車約 57 萬）在這個區間的上緣。</li>
-    <li><b>本案的差異點：</b>B1 連號<b>雙</b>平面車位、一層 4 戶 2 部電梯、戶戶三面採光、太原綠園道首排、中華國小／立人國中學區。</li>
+    <li><b>大環境：</b>台中房價（信義中古屋指數）105→113 年漲約 9 成，114 年起盤整，115 年第 3 季比高點低約 7%、本季已回升；同期營造成本漲約 45%，新屋價格不易降。</li>
+    <li><b>社區行情：</b>同款 68 坪三房，111/04 成交 1,824 萬，114/05 成交 2,880 萬；115 年至今社區沒有任何成交登錄，屋主惜售、釋出量少。</li>
+    <li><b>周邊 15 年內豪宅大樓：</b>步行 1 公里內近一年成交，扣車單價大多在 <b>41～59 萬</b>；屋齡 7～9 年的寶典人文天璽、惠宇清朗、國泰御博苑落在 49～59 萬。</li>
+    <li><b>本案條件：</b>雙橡園開發在市中心少見的 40 戶精品小社區，一層 4 戶配 2 部電梯、戶戶三面採光；10 樓高樓層，太原綠園道首排；B1 坡道平面<b>連號雙車位</b>；中華國小／立人國中學區，近科博館生活圈。</li>
     <li><b>同品牌比較：</b>雙橡園近 5 年新案（2925、2279、2045、S1、1812），同樣 65～75 坪的三房，成交總價多在 3,800～5,200 萬；本案 3,280 萬含雙車位，但屋齡 14 年、地段不同，比較時要一起看。</li>
     <li><b>政策面：</b>總價未達台中高價住宅門檻（4,000 萬），不受 3 成限貸；12/17 央行可能升息半碼，貸款前先確認成數與撥款時間。</li>
   </ul>
 </section>
 
 <section class="card long">
-  <h2><span class="n">1</span>雙橡園櫻ONE 歷年實價登錄</h2>
-  <p class="lead">民國 101 年完工，地上 12 層／地下 3 層，住家 40 戶＋店面 3 戶，一層 4 戶。至 115/12 共有 32 筆登錄（含店面、首次登記），以下依格局分組。</p>
+  <h2><span class="n">1</span>大環境與雙橡園櫻ONE 實價登錄</h2>
 
-  <h3>同款三房（約 68 坪，之3／之5）— 本案同格局</h3>
-  <svg class="chart" id="trend" viewBox="0 0 640 230" role="img" aria-label="68坪三房成交總價走勢"></svg>
-  <div class="scroll"><table class="tbl"><thead><tr><th>成交年月</th><th>樓層</th><th>總價（萬）</th><th>總坪</th><th>含車單價</th><th>成交時屋齡</th></tr></thead>
-    <tr class="hl"><td>本案開價</td><td>10F</td><td>3,280</td><td>68.31</td><td>48.0</td><td>14.5 年</td></tr>
-    <tr><td>114/05</td><td>7F</td><td>2,880</td><td>68.39</td><td>42.1</td><td>12.9 年</td></tr>
-    <tr><td>112/07</td><td>6F</td><td>2,400</td><td>68.39</td><td>35.1</td><td>11.1 年</td></tr>
-    <tr><td>111/04</td><td>9F</td><td>1,824</td><td>68.31</td><td>26.7</td><td>9.8 年</td></tr>
-    <tr><td>108/05</td><td>7F</td><td>1,728</td><td>68.39</td><td>25.3</td><td>6.9 年</td></tr>
-    <tr><td>105/05</td><td>8F</td><td>1,580</td><td>68.31</td><td>23.1</td><td>3.9 年</td></tr>
-    <tr><td>103/08</td><td>3F</td><td>1,516</td><td>68.31</td><td>22.2</td><td>2.2 年</td></tr>
-    <tr><td>103/08</td><td>6F</td><td>1,420</td><td>68.39</td><td>20.8</td><td>2.2 年</td></tr>
-    <tr><td>102/08</td><td>8F</td><td>1,470</td><td>68.39</td><td>21.5</td><td>1.2 年</td></tr>
-    <tr><td>102/04</td><td>9F</td><td>1,500</td><td>68.39</td><td>21.9</td><td>0.8 年</td></tr>
-    <tr><td>102/01</td><td>7F</td><td>1,430</td><td>68.39</td><td>20.9</td><td>0.6 年</td></tr>
-  </table></div>
-
-  <h3>四房（約 79 坪，之1／之2）</h3>
-  <div class="scroll"><table class="tbl"><thead><tr><th>成交年月</th><th>樓層</th><th>總價（萬）</th><th>總坪</th><th>含車單價</th></tr></thead>
-    <tr><td>112/06</td><td>3F</td><td>2,820</td><td>79.11</td><td>35.6</td></tr>
-    <tr><td>112/03</td><td>5F</td><td>2,780</td><td>79.27</td><td>35.1</td></tr>
-    <tr><td>111/05</td><td>7F</td><td>2,568</td><td>79.31</td><td>32.4</td></tr>
-    <tr><td>105/01</td><td>9F</td><td>1,920</td><td>79.27</td><td>24.2</td></tr>
-    <tr><td>104/01</td><td>2F</td><td>1,620</td><td>79.15</td><td>20.5</td></tr>
-    <tr><td>103/12</td><td>9F</td><td>2,000</td><td>79.31</td><td>25.2</td></tr>
-    <tr><td>103/11</td><td>5F</td><td>1,898</td><td>79.31</td><td>23.9</td></tr>
-    <tr><td>103/10</td><td>6F</td><td>1,835</td><td>79.27</td><td>23.1</td></tr>
-    <tr><td>103/03</td><td>2F</td><td>1,616</td><td>79.11</td><td>20.4</td></tr>
-    <tr><td>102/11</td><td>8F</td><td>1,833</td><td>79.31</td><td>23.1</td></tr>
-    <tr><td>101/11</td><td>8F</td><td>1,700</td><td>87.24</td><td>19.5</td></tr>
-    <tr class="sub"><td colspan="5">另有 107/01 4F 1,200 萬一筆，單價明顯偏離同社區行情，可能為特殊交易，不列入判讀。</td></tr>
-  </table></div>
-
-  <h3>頂樓大坪數（96～123 坪）與店面</h3>
-  <div class="scroll"><table class="tbl"><thead><tr><th>成交年月</th><th>位置</th><th>總價（萬）</th><th>總坪</th></tr></thead>
-    <tr><td>108/04</td><td>11-12F（樓中樓）</td><td>2,900</td><td>122.64</td></tr>
-    <tr><td>105/08</td><td>11-12F（樓中樓）</td><td>2,688</td><td>122.52</td></tr>
-    <tr><td>103/06</td><td>11F</td><td>2,665</td><td>96.29</td></tr>
-    <tr><td>105/05</td><td>1F 店面</td><td>2,900</td><td>80.76</td></tr>
-    <tr><td>104/10</td><td>1F 店面</td><td>2,270</td><td>85.12</td></tr>
-    <tr><td>104/01</td><td>1F 店面</td><td>1,900</td><td>67.81</td></tr>
-  </table></div>
-  <p class="note">101/09～10 另有 4 筆首次登記，登記坪數未含公設與車位，單價不可比，不列入。含車單價＝總價÷總坪（含車位坪），方便同社區前後比較。</p>
-
-  <h3>近 5 年（111～115 年）重點</h3>
+  <h3>先看大環境：台中房價走勢</h3>
+  <svg class="chart" id="bigtrend" viewBox="0 0 640 250" role="img" aria-label="台中房價指數與營造成本走勢（105年=100）"></svg>
+  <p class="note" style="margin-top:0">實線：信義房價指數（台中市中古屋）；虛線：營造工程物價總指數（主計總處）。兩條都換算成 105 年第 4 季＝100，方便比較漲幅。115 年房價為第 3 季、營造為 10 月。</p>
   <ul class="pts">
-    <li>近 5 年住家成交 6 筆，全部在 111～114 年，<b>115 年至今無成交登錄</b>，社區釋出量少。</li>
+    <li><b>105→113 年大漲：</b>台中中古屋價格（信義房價指數）漲約 <b>94%</b>；官方的內政部住宅價格指數同期也漲約 62%。</li>
+    <li><b>114 年起盤整：</b>115 年第 3 季比 113 年高點低約 7%，但本季已回升 1.1%，年跌幅連 3 季縮小。</li>
+    <li><b>成本墊高：</b>營造工程物價 105 年到 115 年 10 月漲約 <b>45%</b>，今年仍年增 6% 以上；蓋新房的成本還在漲，新案價格不容易往下。國泰新推案指數台中 115 年第 3 季可能成交價每坪 52.32 萬。</li>
+  </ul>
+
+  <h3>櫻ONE 社區近年成交（111 年起）</h3>
+  <p class="lead">民國 101 年完工，地上 12 層／地下 3 層，住家 40 戶＋店面 3 戶，一層 4 戶。111 年以前的成交時空背景不同，參考價值低，不列入。</p>
+  <div class="scroll"><table class="tbl"><thead><tr><th>成交年月</th><th>格局</th><th>樓層</th><th>總價（萬）</th><th>總坪</th><th>含車單價</th></tr></thead>
+    <tr><td>114/05</td><td>三房 68 坪</td><td>7F</td><td>2,880</td><td>68.39</td><td>42.1</td></tr>
+    <tr><td>112/07</td><td>三房 68 坪</td><td>6F</td><td>2,400</td><td>68.39</td><td>35.1</td></tr>
+    <tr><td>112/06</td><td>四房 79 坪</td><td>3F</td><td>2,820</td><td>79.11</td><td>35.6</td></tr>
+    <tr><td>112/03</td><td>四房 79 坪</td><td>5F</td><td>2,780</td><td>79.27</td><td>35.1</td></tr>
+    <tr><td>111/05</td><td>四房 79 坪</td><td>7F</td><td>2,568</td><td>79.31</td><td>32.4</td></tr>
+    <tr><td>111/04</td><td>三房 68 坪</td><td>9F</td><td>1,824</td><td>68.31</td><td>26.7</td></tr>
+    <tr class="hl"><td>本案開價</td><td>三房 68 坪</td><td>10F</td><td>3,280</td><td>68.31</td><td>48.0</td></tr>
+  </table></div>
+  <p class="note">含車單價＝總價÷總坪（含車位坪），方便同社區前後比較。</p>
+  <ul class="pts">
+    <li>111～114 年住家成交 6 筆；<b>115 年至今沒有成交登錄</b>，社區釋出量少。</li>
     <li>三房同格局：111/04 1,824 萬 → 112/07 2,400 萬 → 114/05 2,880 萬。</li>
     <li>四房：111/05 2,568 萬 → 112/03 2,780 萬 → 112/06 2,820 萬。</li>
-    <li>本案開價 3,280 萬，比 114/05 同格局 7F 成交高 400 萬（約 14%）；本案樓層較高（10F/12F）。</li>
   </ul>
 </section>
 
@@ -152,8 +139,7 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
   <h2><span class="n">2</span>周邊 15 年內豪宅大樓行情</h2>
   <p class="lead">篩選條件：北區、屋齡 15 年內、有 50 坪以上大坪數的電梯大樓；距離為到本社區的直線距離；扣車單價為扣除車位價後的建物單價（車位價依登錄或 5168 估算）。依距離由近到遠排列。</p>
   <div class="scroll"><table class="tbl"><thead><tr><th>社區</th><th>距離<br>屋齡</th><th>最近成交</th><th>樓層</th><th>總價（萬）</th><th>總坪</th><th>扣車<br>單價</th></tr></thead>
-    <tr class="hl"><td class="l">雙橡園櫻ONE（本案）</td><td>—<br>14年</td><td>開價</td><td>10F</td><td>3,280</td><td>68.31</td><td>約 57</td></tr>
-    <tr><td class="l">佳茂上苑<span class="tag">太原路二段</span></td><td>519m<br>12年</td><td>114/04<br>113/06</td><td>15F<br>15F</td><td>2,400<br>3,200</td><td>66.75<br>90.49</td><td>40.0<br>41.6</td></tr>
+        <tr><td class="l">佳茂上苑<span class="tag">太原路二段</span></td><td>519m<br>12年</td><td>114/04<br>113/06</td><td>15F<br>15F</td><td>2,400<br>3,200</td><td>66.75<br>90.49</td><td>40.0<br>41.6</td></tr>
     <tr><td class="l">舜元睦森林<span class="tag">德化街</span></td><td>526m<br>7年</td><td>115/07<br>115/07<br>115/05</td><td>18F<br>3F<br>13F</td><td>3,800<br>3,050<br>3,866</td><td>89.69<br>72.11<br>89.63</td><td>49.6<br>45.8<br>50.5</td></tr>
     <tr><td class="l">國泰綠博苑<span class="tag">忠太東路</span></td><td>527m<br>10年</td><td>114/10</td><td>2F</td><td>3,188</td><td>90.63</td><td>41.4</td></tr>
     <tr><td class="l">惠宇清朗<span class="tag">中清路一段</span></td><td>664m<br>8年</td><td>115/02<br>114/06</td><td>6F<br>11F</td><td>2,680<br>3,208</td><td>57.61<br>68.73</td><td>53.6<br>59.2</td></tr>
@@ -168,7 +154,6 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
   <h3>怎麼看</h3>
   <ul class="pts">
     <li>周邊 15 年內豪宅大樓近一年扣車單價大多在 <b>41～59 萬</b>；屋齡 7～9 年、近捷運文心中清站的寶典人文天璽、惠宇清朗最高（54～59 萬）。</li>
-    <li>本案扣車約 57 萬，比同屋齡帶（12～15 年）的佳茂上苑、櫻花青河、惠宇仰德高，接近 7～9 年新一點的社區。</li>
     <li>以總價看：周邊 66～74 坪近期成交約 2,400～3,200 萬；本案 3,280 萬含<b>連號雙平車</b>（同社區雙車位登錄約 300～340 萬）。</li>
   </ul>
 </section>
@@ -182,12 +167,16 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
     <tr><td class="l">雙橡園2045</td><td>北屯 單元十二<br>預售</td><td>115/08<br>115/08<br>115/07</td><td>19F<br>19F<br>7F</td><td>3,990<br>5,003<br>3,870</td><td>72.01<br>91.51<br>72.01</td><td>69.8<br>73.5<br>67.4</td></tr>
     <tr><td class="l">雙橡園S1</td><td>南屯 單元二<br>4年</td><td>113/08<br>113/06</td><td>16F<br>8F</td><td>3,900<br>3,980</td><td>56.85<br>70.56</td><td>77.8<br>72.1</td></tr>
     <tr><td class="l">雙橡園1812</td><td>南屯 單元二<br>5年</td><td>115/05<br>115/03<br>114/09</td><td>22F<br>17F<br>20F</td><td>3,800<br>3,500<br>4,250</td><td>72.73<br>74.67<br>74.67</td><td>60.0<br>53.0<br>66.6</td></tr>
-    <tr class="hl"><td class="l">雙橡園櫻ONE（本案）</td><td>北區 四期<br>14年</td><td>開價</td><td>10F</td><td>3,280</td><td>68.31</td><td>約 57</td></tr>
   </table></div>
   <ul class="pts">
     <li>雙橡園近 5 年新案，同樣 65～75 坪的三房，扣車單價多在 <b>67～83 萬</b>，總價多在 3,800～5,200 萬。</li>
     <li>櫻ONE 是雙橡園在市中心（北區四期）的作品，40 戶小社區、一層 4 戶，跟新案的大社區規劃不同；新案則有屋齡新、公設新的優勢。</li>
   </ul>
+</section>
+
+<section class="card">
+  <h2><span class="n">i</span>資料來源與說明</h2>
+  <p class="src">大環境：信義房價指數（台中市，115/10/27 更新）、內政部住宅價格指數、主計總處營造工程物價指數、國泰房地產指數。實價登錄：內政部實價登錄資料（經 5168 實價登錄比價王彙整），查詢至 115/12/05；社區基本資料：信義房屋、樂居社區資料；距離：Google 地圖直線距離。實價登錄有 30 天申報期，近一個月成交可能尚未出現。含車單價＝總價÷總坪；扣車單價依登錄車位價計算，未拆分者依 5168 估算。本報告為市場資料整理，不構成投資建議；物件條件以權狀、謄本及現場為準。</p>
 </section>
 
 <section class="card long" id="policy">
@@ -242,12 +231,8 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
   <p class="src" style="margin-top:8px">主要出處：中央銀行新聞稿（115/09/17）、行政院新青安 3.0 公告（115/07/16）、財政部稅務入口網、經濟日報（115/10/28、11/21、11/22、11/30）、工商時報（115/10/23、11/24、11/25、11/30）、中央社（115/11/03、12/01）、自由時報（115/07/29）、聯合報（115/07/31、09/09）。</p>
 </section>
 
-<section class="card">
-  <h2><span class="n">i</span>資料來源與說明</h2>
-  <p class="src">實價登錄：內政部實價登錄資料（經 5168 實價登錄比價王彙整），查詢至 115/12/05；社區基本資料：信義房屋、樂居社區資料；距離：Google 地圖直線距離。實價登錄有 30 天申報期，近一個月成交可能尚未出現。含車單價＝總價÷總坪；扣車單價依登錄車位價計算，未拆分者依 5168 估算。本報告為市場資料整理，不構成投資建議；物件條件以權狀、謄本及現場為準。</p>
-</section>
 
-<section class="card">
+<section class="card sigcard">
   <h2><span class="n">✆</span>有問題隨時問我</h2>
   <div class="sig"><b>蘇聖斌｜0958-810-178 (LINE)</b>
 台灣房屋_年度成交紀錄20戶
@@ -261,20 +246,24 @@ ul.pts{padding-left:20px}ul.pts li{margin:4px 0}
 </main>
 <script>
 (function(){
-  const d=[["102/01",1430],["102/04",1500],["102/08",1470],["103/08",1420],["103/08",1516],["105/05",1580],["108/05",1728],["111/04",1824],["112/07",2400],["114/05",2880]];
-  const ym=s=>{const[a,b]=s.split('/').map(Number);return a+(b-1)/12};
-  const W=640,H=230,L=52,R=20,T=18,B=34,x0=101.5,x1=116,y0=1000,y1=3500;
-  const X=v=>L+(v-x0)/(x1-x0)*(W-L-R),Y=v=>T+(1-(v-y0)/(y1-y0))*(H-T-B);
-  let s='';
-  for(let v=1000;v<=3500;v+=500){s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#dbe5e9"/><text x="${L-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" fill="#5f6f77">${v.toLocaleString()}</text>`}
-  for(let yv=102;yv<=116;yv+=2){s+=`<text x="${X(yv)}" y="${H-12}" font-size="11" text-anchor="middle" fill="#5f6f77">${yv}年</text>`}
-  const pts=d.map(p=>[X(ym(p[0])),Y(p[1])]);
-  s+=`<polyline fill="none" stroke="#0f4c5c" stroke-width="2.5" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
-  pts.forEach((p,i)=>{s+=`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="#0f4c5c"/>`;if([0,6,8,9].includes(i))s+=`<text x="${p[0]}" y="${p[1]-8}" font-size="11" text-anchor="middle" fill="#0a3744">${d[i][1].toLocaleString()}</text>`});
-  const ox=X(ym("115/12")),oy=Y(3280);
-  s+=`<line x1="${pts[9][0]}" y1="${pts[9][1]}" x2="${ox}" y2="${oy}" stroke="#e8731a" stroke-width="2" stroke-dasharray="5 4"/><circle cx="${ox}" cy="${oy}" r="5" fill="#e8731a"/><text x="${ox-6}" y="${oy-9}" font-size="11.5" text-anchor="end" fill="#e8731a" font-weight="700">本案開價 3,280</text>`;
-  s+=`<text x="${L}" y="12" font-size="11" fill="#5f6f77">成交總價（萬）</text>`;
-  document.getElementById('trend').innerHTML=s;
+  const h=[[105,103.46],[106,108.88],[107,112.18],[108,117.87],[109,125.98],[110,149.30],[111,164.90],[112,177.97],[113,200.54],[114,186.93],[114.75,183.64],[115,185.68]];
+  const c=[[105,83.02],[106,85.33],[107,87.74],[108,89.23],[109,92.76],[110,103.25],[111,107.92],[112,109.88],[113,111.84],[114,112.86],[114.83,120.50]];
+  const H=h.map(p=>[p[0]===115?114.75:(p[0]===114.75?114.5:p[0]),p[1]/103.46*100]);
+  const C=c.map(p=>[p[0],p[1]/83.02*100]);
+  const W=640,HH=250,L=44,R=86,T=16,B=30,x0=105,x1=115,y0=90,y1=200;
+  const X=v=>L+(v-x0)/(x1-x0)*(W-L-R),Y=v=>T+(1-(v-y0)/(y1-y0))*(HH-T-B);
+  let s="";
+  for(let v=100;v<=200;v+=25){s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#dbe5e9"/><text x="${L-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" fill="#5f6f77">${v}</text>`}
+  for(let yv=105;yv<=115;yv+=2){s+=`<text x="${X(yv)}" y="${HH-10}" font-size="11" text-anchor="middle" fill="#5f6f77">${yv}年</text>`}
+  s+=`<rect x="${X(113)}" y="${T}" width="${X(115)-X(113)}" height="${HH-T-B}" fill="#fff3e8" opacity=".7"/><text x="${(X(113)+X(115))/2}" y="${T+12}" font-size="10.5" text-anchor="middle" fill="#e8731a">盤整</text>`;
+  const pl=(A,col,dash)=>`<polyline fill="none" stroke="${col}" stroke-width="2.6" ${dash?'stroke-dasharray="6 4"':''} points="${A.map(p=>X(p[0])+","+Y(p[1])).join(" ")}"/>`;
+  s+=pl(C,"#e8731a",1)+pl(H,"#0f4c5c",0);
+  H.forEach(p=>s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="3" fill="#0f4c5c"/>`);
+  const lh=H[H.length-1],lc=C[C.length-1],pk=H[8];
+  s+=`<text x="${X(pk[0])}" y="${Y(pk[1])-8}" font-size="11" text-anchor="middle" fill="#0a3744" font-weight="700">高點 ${pk[1].toFixed(0)}</text>`;
+  s+=`<text x="${X(lh[0])+8}" y="${Y(lh[1])+4}" font-size="11.5" fill="#0a3744" font-weight="700">房價 ${lh[1].toFixed(0)}</text>`;
+  s+=`<text x="${X(lc[0])+8}" y="${Y(lc[1])+4}" font-size="11.5" fill="#e8731a" font-weight="700">營造 ${lc[1].toFixed(0)}</text>`;
+  document.getElementById("bigtrend").innerHTML=s;
 })();
 </script>
 </body>
