@@ -75,6 +75,17 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 @media (min-width:641px){.card.img{grid-row:span 3}}
 @media (max-width:640px){.cards{grid-template-columns:1fr}}
 
+/* 實景輪播 */
+.reel{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track video{flex:0 0 100%;width:100%;aspect-ratio:4/3;object-fit:cover;scroll-snap-align:center;background:#ddd;display:block}
+.reel .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px}
+.dots{display:flex;gap:6px;flex:1}
+.dots button{flex:1;max-width:48px;height:4px;border:0;border-radius:2px;background:var(--line);cursor:pointer;padding:0}
+.dots button.on{background:var(--gold)}
+.reel .num{font-size:18px;color:var(--green);letter-spacing:1px;white-space:nowrap}
+
 /* 照片 */
 .photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#fff}
 .photo figcaption,.note{font-size:12.5px;color:var(--faint);padding:8px 2px 0}
@@ -215,7 +226,18 @@ details p{padding:0 18px 18px;color:var(--muted)}
 <section id="real">
  <div class="in">
   <div class="h"><h2>先建後售，眼見為憑</h2><div class="en">READY TO VIEW</div><p>房子已經蓋好。採光、棟距、外牆質感、電梯，都能到現場親眼看、親手摸，不用看圖想像。</p></div>
-  <figure class="photo"><img src="assets/renmei/angle.webp" alt="仁美映序 外觀側面" width="1059" height="805" loading="lazy"><figcaption>外觀示意圖，實際以現場為準</figcaption></figure>
+  <div class="reel" id="reel">
+   <div class="track" id="track">
+    <video src="assets/renmei/v1.mp4" poster="assets/renmei/v1.webp" muted loop playsinline preload="none" width="1280" height="960"></video>
+    <video src="assets/renmei/v2.mp4" poster="assets/renmei/v2.webp" muted loop playsinline preload="none" width="1280" height="960"></video>
+    <video src="assets/renmei/v3.mp4" poster="assets/renmei/v3.webp" muted loop playsinline preload="none" width="1280" height="960"></video>
+    <video src="assets/renmei/v4.mp4" poster="assets/renmei/v4.webp" muted loop playsinline preload="none" width="1280" height="960"></video>
+    <video src="assets/renmei/v5.mp4" poster="assets/renmei/v5.webp" muted loop playsinline preload="none" width="1280" height="960"></video>
+    <video src="assets/renmei/v6.mp4" poster="assets/renmei/v6.webp" muted loop playsinline preload="none" width="1280" height="960"></video>
+   </div>
+   <div class="bar"><div class="dots" id="dots"></div><div class="num serif" id="num">01 / 06</div></div>
+  </div>
+  <p class="note">完工實景影片，左右滑看 6 段。</p>
 
   <div class="grp">
    <h3>不再有老透天的煩惱</h3>
@@ -356,6 +378,17 @@ details p{padding:0 18px 18px;color:var(--muted)}
 <script>
 (function(){
 'use strict';
+/* 實景輪播：只播看得到的那段 */
+(function(){
+  const tr=document.getElementById('track'),vs=[...tr.querySelectorAll('video')],dots=document.getElementById('dots'),num=document.getElementById('num');
+  let cur=0,inView=false;
+  vs.forEach((v,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','第 '+(i+1)+' 段');b.onclick=()=>tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'});dots.appendChild(b);});
+  const pad=n=>String(n).padStart(2,'0');
+  function show(i){cur=i;[...dots.children].forEach((b,k)=>b.classList.toggle('on',k===i));num.textContent=pad(i+1)+' / '+pad(vs.length);vs.forEach((v,k)=>{if(k===i&&inView){v.play().catch(()=>{});}else{v.pause();}});}
+  tr.addEventListener('scroll',()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!==cur)show(i);},{passive:true});
+  new IntersectionObserver(es=>{inView=es[0].isIntersecting;show(cur);},{threshold:.4}).observe(tr);
+  show(0);
+})();
 const f=document.getElementById('form'),err=document.getElementById('err');
 f.addEventListener('submit',e=>{
   e.preventDefault();
