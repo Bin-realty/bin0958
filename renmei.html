@@ -92,23 +92,12 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .grp{margin-top:22px}
 .grp h3{font-size:17px;color:var(--green);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 
-/* 格局 */
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.plan{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
-.plan img{background:#f3f2ee;width:100%;max-height:440px;object-fit:contain}
-.plan .tx{padding:14px 18px 18px}
-.plan h3{font-size:17px;color:var(--green)}
-.plan .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.plan .tags span{font-size:13.5px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
-.floors{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);margin-top:14px;padding:6px 18px}
-.floors div{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
-.floors div:last-child{border-bottom:0}
-.floors b{flex:none;width:44px;color:var(--gold-d);font-family:"Noto Serif TC",serif}
+/* 基本資料 */
 .spec{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin-top:14px;font-size:15px}
 .spec th,.spec td{padding:11px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .spec tr:last-child th,.spec tr:last-child td{border-bottom:0}
 .spec th{width:96px;color:var(--muted);font-weight:500;background:#fbfaf7}
-@media (max-width:640px){.plans{grid-template-columns:1fr}.spec th{width:84px;padding:10px 12px}.spec td{padding:10px 12px}}
+@media (max-width:640px){.spec th{width:84px;padding:10px 12px}.spec td{padding:10px 12px}}
 
 /* 生活圈 */
 .mapbox{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;align-items:start}
@@ -262,26 +251,10 @@ details p{padding:0 18px 18px;color:var(--muted)}
  </div>
 </section>
 
-<!-- 4 格局 -->
-<section id="plan">
+<!-- 4 基本資料 -->
+<section id="spec">
  <div class="in">
-  <div class="h"><h2>格局</h2><div class="en">FLOOR PLAN</div><p>4+1 房（D 棟 6+1 房），一層一個用途，公私分明。</p></div>
-  <div class="plans">
-   <div class="plan"><img src="assets/renmei/plan2f.webp" alt="客餐廚樓層平面示意" width="930" height="1389" loading="lazy"><div class="tx"><h3>客餐廚樓層</h3><div class="tags"><span>開放式餐廚</span><span>一體化客廳</span><span>客用衛浴</span><span>休閒陽台</span><span>樓梯在側邊不干擾</span></div></div></div>
-   <div class="plan"><img src="assets/renmei/plan3f.webp" alt="主臥樓層平面示意" width="980" height="1426" loading="lazy"><div class="tx"><h3>整層主臥</h3><div class="tags"><span>King Size 大床</span><span>獨立更衣室</span><span>完整衛浴</span><span>化妝台</span><span>靠窗閱讀區</span></div></div></div>
-  </div>
-  <p class="note">平面為示意圖，各戶格局略有不同，以現場與合約為準。</p>
-
-  <div class="floors">
-   <div><b>1F</b><span>玄關、車庫、客用衛浴</span></div>
-   <div><b>2F</b><span>客廳、餐廳、廚房、陽台</span></div>
-   <div><b>3F</b><span>整層主臥（更衣室、衛浴）</span></div>
-   <div><b>4F</b><span>兩間臥室、衛浴</span></div>
-   <div><b>R1</b><span>多功能室、露臺</span></div>
-   <div><b>R2</b><span>多功能室、陽台</span></div>
-  </div>
-  <p class="note">以 A2 戶為例，各戶配置不同，歡迎索取您想看那一戶的平面圖。</p>
-
+  <div class="h"><h2>基本資料</h2><div class="en">SPECIFICATIONS</div></div>
   <table class="spec">
    <tr><th>類型</th><td>電梯透天別墅（社區型，四棟八戶）</td></tr>
    <tr><th>樓層</th><td>地上 4 層＋屋突 2 層</td></tr>
@@ -388,7 +361,7 @@ details p{padding:0 18px 18px;color:var(--muted)}
   <div class="qr"><img src="assets/line_qr.png" alt="LINE QR code" width="96" height="96" loading="lazy"><span>用電腦看的話，手機掃這個 QR code 加 LINE。</span></div>
 
   <div class="sig">蘇聖斌｜0958-810-178 (LINE)<br>台灣房屋_年度成交紀錄20戶<br>松竹11期特許加盟店<br>尚峰不動產有限公司<br>林建宏（103）中市經紀字第00667號<br>蘇聖斌（111）登字第416424號</div>
-  <div class="legal">外觀、平面、設備圖為示意圖，非實體拍攝，實際以現場及合約為準。面積依建物標示清冊整理，價格依戶別不同，以現場價目為準。周邊建設與距離為估算，以各單位公告為準。</div>
+  <div class="legal">外觀、設備圖為示意圖，非實體拍攝，實際以現場及合約為準。面積依建物標示清冊整理，價格依戶別不同，以現場價目為準。周邊建設與距離為估算，以各單位公告為準。</div>
  </div>
 </section>
 
